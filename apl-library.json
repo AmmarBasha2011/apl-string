@@ -1,0 +1,16 @@
+{
+  "name": "string",
+  "version": "1.0.0",
+  "title": "مكتبة string للغة APL",
+  "description": "كلمات عربية إضافية للغة APL (string).",
+  "entry": "string_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "string"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-string"
+}
