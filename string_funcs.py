@@ -5,7 +5,7 @@ Transpiles Arabic keywords to Python string module
 
 STRING_FUNCS = {
     "أحرف_كبيرة_أول_كل_كلمة": "string.capwords",
-    "قالب_نص": "string.Template",
+    "قالب_سلسلة": "string.Template",
 }
 
 STRING_CONSTANTS = {
