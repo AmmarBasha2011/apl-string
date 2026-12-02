@@ -23,7 +23,7 @@
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
 | `أحرف_كبيرة_أول_كل_كلمة` | `string.capwords` | دالة |
-| `قالب_نص` | `string.Template` | دالة |
+| `قالب_سلسلة` | `string.Template` | دالة |
 | `حروف_انجليزية` | `string.ascii_letters` | ثابت |
 | `حروف_صغيرة_ثابتة` | `string.ascii_lowercase` | ثابت |
 | `حروف_كبيرة_ثابتة` | `string.ascii_uppercase` | ثابت |
